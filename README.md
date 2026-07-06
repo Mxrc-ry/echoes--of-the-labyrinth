@@ -30,6 +30,7 @@ Some areas require interaction with objects such as doors, pickups, and weapons.
 | Action | Key / Button |
 |---|---|
 | Move | W, A, S, D |
+| Press O to see the objective |
 | Look Around | Mouse |
 | Interact / Pick Up | E |
 | Shoot | Left Mouse Button |
